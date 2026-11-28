@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Finder: find houses, apartments and rooms to rent or buy</title>
+<!--META-->
+<meta name="theme-color" content="#0e7c7b">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to main content</a>
+<header class="top">
+  <a class="brand" href="/" data-link><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg>Home Finder</a>
+  <nav id="nav" aria-label="Main"></nav>
+</header>
+<main id="view" tabindex="-1"><p class="empty">Loading…</p></main>
+<footer class="foot">
+  <span>&copy; <span id="yr"></span> Home Finder</span>
+  <nav aria-label="Footer"><a href="/terms" data-link>Terms</a><a href="/privacy" data-link>Privacy</a></nav>
+</footer>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:1rem">Home Finder needs JavaScript to search and show maps.</p></noscript>
+<script src="/vendor/leaflet/leaflet.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
